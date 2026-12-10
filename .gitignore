@@ -1,0 +1,10 @@
+/build/
+/Debug/
+/Release/
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.su
+/.remote-check/
